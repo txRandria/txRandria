@@ -6,6 +6,7 @@ Based in **Madagascar** and open to **remote international opportunities**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Fabien_Tahina-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabien-tahina-8317b7344/)
 [![Portfolio](https://img.shields.io/badge/Open_Source-Security_Skills-181717?logo=github)](https://github.com/txRandria/skills)
+[![WSYD IA](https://img.shields.io/badge/WSYD_IA-Website_Doctor_AI-0D9488)](https://wsyd-ia.com)
 
 ## About me
 

@@ -48,6 +48,10 @@ The central principle is simple:
 
 > Do not trust the configuration. Verify the observable effect.
 
+## WSYD IA
+
+[Website Doctor AI](https://app.wsyd-ia.com) helps small businesses see how Google and AI assistants see their websites, with a free diagnostic and an AI visibility score.
+
 ## Open to work
 
 I am interested in remote roles as:
